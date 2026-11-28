@@ -1,4 +1,5 @@
 .agents/
 .claude/
+.openbot/
 *.log
 .DS_Store

@@ -7,15 +7,35 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="container">
-    <h1>📋 Pengingat Tugas</h1>
-    <form id="todo-form" autocomplete="off">
-      <input type="text" id="todo-input" placeholder="Tambah tugas baru..." required>
-      <button type="submit">Tambah</button>
+  <main class="app">
+    <header class="app-header">
+      <h1>Pengingat Tugas</h1>
+      <p class="subtitle">Catat, tandai, dan bereskan harimu.</p>
+    </header>
+
+    <form id="todo-form" autocomplete="off" class="todo-form">
+      <label class="sr-only" for="todo-input">Tugas baru</label>
+      <input type="text" id="todo-input" placeholder="Tambah tugas baru…" required>
+      <button type="submit" class="add-btn" aria-label="Tambah tugas">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span>Tambah</span>
+      </button>
     </form>
-    <ul id="todo-list"></ul>
-    <p id="empty-state" class="empty">Belum ada tugas. Tambah satu di atas.</p>
-  </div>
+
+    <p id="todo-count" class="counter" aria-live="polite"></p>
+
+    <ul id="todo-list" class="todo-list"></ul>
+
+    <p id="empty-state" class="empty" hidden>
+      <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false">
+        <path d="M9 6h6M9 10h6M9 14h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span>Belum ada tugas. Tambah satu di atas.</span>
+    </p>
+  </main>
+  <script src="todo-core.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
