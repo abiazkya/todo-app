@@ -1,0 +1,4 @@
+.agents/
+.claude/
+*.log
+.DS_Store
